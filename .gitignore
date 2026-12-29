@@ -1,0 +1,5 @@
+.DS_Store
+docs/.obsidian/workspace*.json
+docs/.trash/
+__pycache__/
+.env
