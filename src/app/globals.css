@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --canvas: #fafbfa;
+  --surface: #ffffff;
+  --ink: #14251c;
+  --muted: #51625a;
+  --line: #d5ddd8;
+  --control: #7d8d84;
+  --leaf: #17663f;
+  --leaf-strong: #0f4a2d;
+  --on-leaf: #ffffff;
+  --software: #3f4fa3;
+  --danger: #a72a22;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0f1713;
+    --surface: #17211c;
+    --ink: #e8efeb;
+    --muted: #a3b3aa;
+    --line: #2c3a33;
+    --control: #6c7d74;
+    --leaf: #6fcf9b;
+    --leaf-strong: #93e0b5;
+    --on-leaf: #0b1f14;
+    --software: #a9b6f5;
+    --danger: #f39a92;
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-leaf: var(--leaf);
+  --color-leaf-strong: var(--leaf-strong);
+  --color-on-leaf: var(--on-leaf);
+  --color-software: var(--software);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-public-sans);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--leaf);
+    outline-offset: 2px;
+  }
+}
+
+@utility button-primary {
+  @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-md bg-leaf px-6 font-semibold text-on-leaf transition-colors hover:bg-leaf-strong disabled:cursor-default disabled:opacity-60;
+}
+
+@utility field {
+  @apply min-h-12 w-full rounded-md border border-control bg-surface px-4 text-base text-ink;
+}
+
+@utility text-link {
+  @apply font-medium text-leaf underline underline-offset-4 hover:text-leaf-strong;
+}

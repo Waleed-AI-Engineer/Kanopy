@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "70ctd026fc0000012",
+    "type": "government",
+    "title": "ICE enforcement case management modernization",
+    "description": "THIS ORDER PROVIDES ENFORCEMENT REMOVAL OPERATIONS MODERNIZATION AND OPERATIONAL CAPABILITY FOR THE ENFORCEMENT CASE MANAGEMENT SYSTEM ON THE CASE MANAGEMENT AND ANALYTICS PLATFORM IN SUPPORT OF THE U.S. IMMIGRATIONS CUSTOMS ENFORCEMENT MISSION.",
+    "agency": "Department of Homeland Security (DHS)",
+    "office": "U.S. Immigration and Customs Enforcement",
+    "startDate": "2026-05-05",
+    "endDate": "2027-05-04",
+    "amount": 86271599.3,
+    "recipient": "PALANTIR TECHNOLOGIES INC.",
+    "tags": [
+      "case management",
+      "software publishers"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70CTD026FC0000012_7012_70RTAC26A00000001_7001"
+  },
+  {
+    "id": "2023h225f00146",
+    "type": "government",
+    "title": "IRS Criminal Investigation cloud case management system",
+    "description": "INTERNAL REVENUE SERVICE CRIMINAL INVESTIGATION HAS A REQUIREMENT FOR DESIGNING, AND DEPLOYING A NEW CLOUD-BASED ENTERPRISE CASE MANAGEMENT SYSTEM TO COLLECT AND ANALYZE DATA, CATALOG ISSUES, AND POTENTIAL SOLUTIONS TO ACCOMPLISH ITS MISSION.",
+    "agency": "Department of the Treasury",
+    "office": "Internal Revenue Service (IRS)",
+    "startDate": "2025-09-30",
+    "endDate": "2028-09-29",
+    "amount": 28450000.0,
+    "recipient": "MONKTON, INC.",
+    "tags": [
+      "case management",
+      "computing infrastructure providers, data processing, web hosting, and related services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_2023H225F00146_2050_FA259520D0001_9700"
+  },
+  {
+    "id": "2032h524f00348",
+    "type": "government",
+    "title": "CFIUS case management system",
+    "description": "THIS DELIVERY ORDER IS TO ACQUIRE COMMITTEE ON FOREIGN INVESTMENT IN THE UNITED STATES (CFIUS) CASE MANAGEMENT SYSTEM (CMS) APPLICATION, WEB DEVELOPMENT SERVICES, MAINTENANCE SERVICES, AND TECHNICAL PROGRAM MANAGEMENT SERVICES.",
+    "agency": "Department of the Treasury",
+    "office": "Internal Revenue Service (IRS)",
+    "startDate": "2024-06-04",
+    "endDate": "2026-12-02",
+    "amount": 23684336.8,
+    "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+    "tags": [
+      "case management",
+      "computer systems design services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_2032H524F00348_2050_47QTCK18D0036_4732"
+  },
+  {
+    "id": "fa701425c0035",
+    "type": "government",
+    "title": "Air Force OSI records and investigations network (ORION)",
+    "description": "THE SCOPE OF WORK IS FOR NON-PERSONAL SERVICES CONTRACT TO DEVELOP THE OSI RECORDS,INVESTIGATIONS AND OPERATIONS NETWORK (ORION); A CLOUD-BASED CASE MANAGEMENT SYSTEM USED TO RECORD, MANAGE AND REPORT CRIMINAL INVESTIGATIVE MATTERS INVOLVING THE DAF.",
+    "agency": "Department of Defense (DOD)",
+    "office": "Department of the Air Force",
+    "startDate": "2025-07-01",
+    "endDate": "2027-06-30",
+    "amount": 20068881.62,
+    "recipient": "HUMANIT SOLUTIONS LLC",
+    "tags": [
+      "case management",
+      "other computer related services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_FA701425C0035_9700_-NONE-_-NONE-"
+  },
+  {
+    "id": "205ae926f00123",
+    "type": "government",
+    "title": "Treasury enterprise case management, collection and examination",
+    "description": "ENTERPRISE CASE MANAGEMENT SYSTEM DEVELOPMENT SERVICES TASK ORDER 5 CAMPUS COLLECTION AND EXAMINATION MODERNIZATION BASE AWARD",
+    "agency": "Department of the Treasury",
+    "office": "Internal Revenue Service (IRS)",
+    "startDate": "2026-09-30",
+    "endDate": "2027-09-29",
+    "amount": 17395712.0,
+    "recipient": "THUNDERYARD LIBERTY JV LLC",
+    "tags": [
+      "case management",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_205AE926F00123_2050_2032H525A00022_2050"
+  },
+  {
+    "id": "70b06c23c00000061",
+    "type": "government",
+    "title": "CBP professional responsibility case management",
+    "description": "U.S. CUSTOMS AND BORDER PROTECTION (CBP) OFFICE OF PROFESSIONAL RESPONSIBILITY, REQUIRES A CUSTOMIZABLE CASE MANAGEMENT SYSTEM SOFTWARE AS A SERVICE SOLUTION IN FEDRAMP FOR INVESTIGATION DATA ON ALLEGATIONS OF CRIMINAL AND ADMINISTRATIVE VIOLATIONS.",
+    "agency": "Department of Homeland Security (DHS)",
+    "office": "U.S. Customs and Border Protection",
+    "startDate": "2023-09-06",
+    "endDate": "2027-09-05",
+    "amount": 14861610.05,
+    "recipient": "ESI ACQUISITION INC",
+    "tags": [
+      "case management",
+      "other computer related services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70B06C23C00000061_7014_-NONE-_-NONE-"
+  },
+  {
+    "id": "63nlrb23f0062",
+    "type": "government",
+    "title": "NLRB case management system modernization",
+    "description": "CASE MANAGEMENT SYSTEM MODERNIZATION",
+    "agency": "National Labor Relations Board (NLRB)",
+    "office": "National Labor Relations Board (NLRB)",
+    "startDate": "2023-09-20",
+    "endDate": "2026-09-19",
+    "amount": 9469604.21,
+    "recipient": "GLOBAL ALLIANT INC",
+    "tags": [
+      "case management",
+      "computer systems design services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_63NLRB23F0062_6300_47QTCB21D0056_4732"
+  },
+  {
+    "id": "140a1623c0007",
+    "type": "government",
+    "title": "Bureau of Indian Affairs enterprise case management support",
+    "description": "ENTERPRISE CASE MANAGEMENT SYSTEM SUPPORT FOR BIA",
+    "agency": "Department of the Interior",
+    "office": "Bureau of Indian Affairs and Bureau of Indian Education",
+    "startDate": "2023-07-01",
+    "endDate": "2027-06-30",
+    "amount": 9403324.67,
+    "recipient": "ARCTIC INFORMATION TECHNOLOGY, INC.",
+    "tags": [
+      "case management",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_140A1623C0007_1450_-NONE-_-NONE-"
+  },
+  {
+    "id": "47qfda20f0076",
+    "type": "government",
+    "title": "Ginnie Mae dedicated cloud migration",
+    "description": "GINNE MAE IT INTEGRATED CLOUD DEDICATED CLOUD MIGRATION",
+    "agency": "General Services Administration (GSA)",
+    "office": "Federal Acquisition Service",
+    "startDate": "2020-09-14",
+    "endDate": "2026-09-13",
+    "amount": 192861794.2,
+    "recipient": "DELOITTE CONSULTING LLP",
+    "tags": [
+      "cloud migration",
+      "computer systems design services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_47QFDA20F0076_4732_GS35F0617Y_4732"
+  },
+  {
+    "id": "15bnas21frca00031",
+    "type": "government",
+    "title": "SENTRY modernization and cloud migration",
+    "description": "SENTRY MODERNIZATION AND CLOUD MIGRATION",
+    "agency": "Department of Justice (DOJ)",
+    "office": "Federal Prison System / Bureau of Prisons",
+    "startDate": "2021-09-24",
+    "endDate": "2027-09-30",
+    "amount": 52723853.72,
+    "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+    "tags": [
+      "cloud migration",
+      "computer systems design services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_15BNAS21FRCA00031_1540_47QTCK18D0014_4732"
+  },
+  {
+    "id": "70rcsa19fr0000012",
+    "type": "government",
+    "title": "IP Gateway cloud migration and operations",
+    "description": "TASK ORDER FOR CLOUD MIGRATION AND O&M OF IP GATEWAY",
+    "agency": "Department of Homeland Security (DHS)",
+    "office": "Office of Procurement Operations",
+    "startDate": "2019-09-23",
+    "endDate": "2025-02-28",
+    "amount": 36520122.44,
+    "recipient": "CAPGEMINI GOVERNMENT SOLUTIONS LLC",
+    "tags": [
+      "cloud migration",
+      "computer systems design services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70RCSA19FR0000012_7001_47QTCK18D0054_4732"
+  },
+  {
+    "id": "13tech25f00000069",
+    "type": "government",
+    "title": "Commerce data center and cloud migration support",
+    "description": "ON-PREMISE AND CLOUD INFRASTRUCTURE SUPPORT SERVICES CALL ORDER 0001 FOR DATA CENTER AND CLOUD MIGRATION SUPPORT DATE OF AWARD THROUGH 05/31/2026",
+    "agency": "Department of Commerce",
+    "office": "U.S. Census Bureau",
+    "startDate": "2025-05-30",
+    "endDate": "2026-05-31",
+    "amount": 18747152.14,
+    "recipient": "IGNITEACTION LLC",
+    "tags": [
+      "cloud migration",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_13TECH25F00000069_1323_1333LB25A00000002_1323"
+  },
+  {
+    "id": "70b04c25f00000512",
+    "type": "government",
+    "title": "CBP cloud access point and interconnection services",
+    "description": "INTER CONNECTION POINT SERVICES TO SUPPORT THE REQUIREMENT OF THE CLOUD MIGRATION EFFORT, CBP ALSO IMPLEMENTED THE CLOUD ACCESS POINT (CAP) AT THE COLOCATION FACILITIES FOR CONNECTIVITY TO CLOUD SERVICE PROVIDERS (CSPS) AND CLOUD SERVICES.",
+    "agency": "Department of Homeland Security (DHS)",
+    "office": "U.S. Customs and Border Protection",
+    "startDate": "2025-08-16",
+    "endDate": "2028-01-05",
+    "amount": 13527519.32,
+    "recipient": "EQUINIX, INC.",
+    "tags": [
+      "cloud migration",
+      "other computer related services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70B04C25F00000512_7014_GS35F401BA_4732"
+  },
+  {
+    "id": "75r60226c00001",
+    "type": "government",
+    "title": "Organ transplant network (OPTN) cloud migration",
+    "description": "HSB115 C 7520 OPTN CLOUD MIGRATION AND HARDWARE: THE PURPOSE OF THIS CONTRACT IS TO PROVIDE ALL PERSONNEL, MANAGEMENT, MATERIALS, EQUIPMENT, AND SERVICES NECESSARY TO MIGRATE THE ORGAN PROCUREMENT AND TRANSPLANTATION NETWORK (OPTN) INFORMATION TECHNO…",
+    "agency": "Department of Health and Human Services (HHS)",
+    "office": "Health Resources and Services Administration",
+    "startDate": "2025-11-12",
+    "endDate": "2027-07-25",
+    "amount": 12040480.35,
+    "recipient": "UNITED NETWORK FOR ORGAN SHARING",
+    "tags": [
+      "cloud migration",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_75R60226C00001_7526_-NONE-_-NONE-"
+  },
+  {
+    "id": "2031jw24f00034",
+    "type": "government",
+    "title": "Treasury Appian platform cloud migration",
+    "description": "APPIAN PLATFORM CLOUD MIGRATION",
+    "agency": "Department of the Treasury",
+    "office": "Office of the Comptroller of the Currency",
+    "startDate": "2023-12-29",
+    "endDate": "2027-12-28",
+    "amount": 8592989.91,
+    "recipient": "REDHAWK IT SOLUTIONS, LLC",
+    "tags": [
+      "cloud migration",
+      "other computer related services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_2031JW24F00034_2046_NNG15SD38B_8000"
+  },
+  {
+    "id": "w912ds19c0015",
+    "type": "government",
+    "title": "New York long-span bridge security improvements",
+    "description": "CONSTRUCTION OF PHYSICAL SECURITY/SAFETY IMPROVEMENTS IN THE NEW YORK, NY AREA (MANHATTAN AND BROOKLYN BOROUGHS) ON AND AROUND LONG SPAN BRIDGES.",
+    "agency": "Department of Defense (DOD)",
+    "office": "Department of the Army",
+    "startDate": "2019-09-12",
+    "endDate": "2026-07-23",
+    "amount": 450073674.0,
+    "recipient": "KIEWIT INFRASTRUCTURE CO.",
+    "tags": [
+      "construction",
+      "highway, street, and bridge construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_W912DS19C0015_9700_-NONE-_-NONE-"
+  },
+  {
+    "id": "n6274225c1308",
+    "type": "government",
+    "title": "Aircraft parking apron, RAAF Base Darwin",
+    "description": "FY23 MCON P-923 AIRCRAFT PARKING APRON, ROYAL AUSTRALIAN AIR FORCE BASE, DARWIN, AUSTRALIA",
+    "agency": "Department of Defense (DOD)",
+    "office": "Department of the Navy",
+    "startDate": "2025-03-31",
+    "endDate": "2028-05-29",
+    "amount": 417668235.64,
+    "recipient": "SLSCO, LTD.",
+    "tags": [
+      "construction",
+      "highway, street, and bridge construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_N6274225C1308_9700_-NONE-_-NONE-"
+  },
+  {
+    "id": "w911kb22c0012",
+    "type": "government",
+    "title": "Joint Base Elmendorf-Richardson runway extension",
+    "description": "JBE054 RUNWAY EXTENSION, JBER, ALASKA",
+    "agency": "Department of Defense (DOD)",
+    "office": "Department of the Army",
+    "startDate": "2022-07-22",
+    "endDate": "2026-12-31",
+    "amount": 395794224.73,
+    "recipient": "KIEWIT INFRASTRUCTURE WEST CO.",
+    "tags": [
+      "construction",
+      "highway, street, and bridge construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_W911KB22C0012_9700_-NONE-_-NONE-"
+  },
+  {
+    "id": "12445126c0001",
+    "type": "government",
+    "title": "Hurricane Helene disaster reconstruction, Virginia",
+    "description": "MORATORIUM EXCEPTION\" BLI DDVAK725 HURRICANE HELENE VCT DISASTER RECON DESIGN-BUILD HURRICANE HELENE IN VA",
+    "agency": "Department of Agriculture (USDA)",
+    "office": "Forest Service",
+    "startDate": "2025-11-06",
+    "endDate": "2027-03-31",
+    "amount": 260562774.7,
+    "recipient": "KIEWIT INFRASTRUCTURE SOUTH CO",
+    "tags": [
+      "construction",
+      "highway, street, and bridge construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_12445126C0001_12C2_-NONE-_-NONE-"
+  },
+  {
+    "id": "nng06hx01c",
+    "type": "government",
+    "title": "Space environment instruments (SEISS) for weather satellites",
+    "description": "TAS::80 0122::TAS SPACE ENVIRONMENT IN-SITU (SEISS) INSTRUMENTS FOR WEATHER SATELLITES",
+    "agency": "National Aeronautics and Space Administration (NASA)",
+    "office": "National Aeronautics and Space Administration (NASA)",
+    "startDate": "2006-08-24",
+    "endDate": "2039-06-25",
+    "amount": 133471390.0,
+    "recipient": "ASSURANCE TECHNOLOGY CORP",
+    "tags": [
+      "weather satellites",
+      "engineering services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_NNG06HX01C_8000_-NONE-_-NONE-"
+  },
+  {
+    "id": "80gsfc24ca026",
+    "type": "government",
+    "title": "GeoXO atmospheric composition instrument",
+    "description": "GEOSTATIONARY EXTENDED OBSERVATIONS (GEOXO) ATMOSPHERIC COMPOSITION (ACX) IS A NEW INSTRUMENT FOR THE GEOXO WEATHER SATELLITE SERIES. ACX IS A HYPERSPECTRAL, UV THROUGH VISIBLE IMAGING SPECTROMETER.",
+    "agency": "National Aeronautics and Space Administration (NASA)",
+    "office": "National Aeronautics and Space Administration (NASA)",
+    "startDate": "2024-05-20",
+    "endDate": "2048-10-31",
+    "amount": 27000000.0,
+    "recipient": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+    "tags": [
+      "weather satellites",
+      "guided missile and space vehicle manufacturing"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_80GSFC24CA026_8000_-NONE-_-NONE-"
+  },
+  {
+    "id": "1305m224f0046",
+    "type": "government",
+    "title": "Weather satellite antenna system support",
+    "description": "TIER-3 OPERATIONAL SUPPORT, MAINTENANCE, AND PREVENTATIVE MAINTENANCE SERVICES FOR THE NWS GEOSTATIONARY WEATHER SATELLITE ANTENNA SYSTEMS(GWSAS)",
+    "agency": "Department of Commerce",
+    "office": "National Oceanic and Atmospheric Administration (NOAA)",
+    "startDate": "2024-03-10",
+    "endDate": "2027-03-09",
+    "amount": 1407931.2,
+    "recipient": "EARTH RESOURCES TECHNOLOGY, LLC",
+    "tags": [
+      "weather satellites",
+      "research and development in the physical, engineering, and life sciences (except nanotechnology and biotechnology)"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_1305M224F0046_1330_1305M423DNEEA0006_1330"
+  },
+  {
+    "id": "36c10b23f0346",
+    "type": "government",
+    "title": "VA Cybersecurity Operations Center support",
+    "description": "VA CYBERSECURITY OPERATIONS CENTER NEXT GENERATION II (CSOC NG II) SUPPORT",
+    "agency": "Department of Veterans Affairs (VA)",
+    "office": "Department of Veterans Affairs (VA)",
+    "startDate": "2023-09-29",
+    "endDate": "2027-09-28",
+    "amount": 219083824.48,
+    "recipient": "MAVERIS LLC",
+    "tags": [
+      "cybersecurity",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_36C10B23F0346_3600_47QSWA18D008Q_4732"
+  },
+  {
+    "id": "w912dr26ca019",
+    "type": "government",
+    "title": "Fort Meade cybersecurity operations facility",
+    "description": "P000 CYBERSECURITY OPERATIONS FACILITY AT FORT MEADE, MARYLAND",
+    "agency": "Department of Defense (DOD)",
+    "office": "Department of the Army",
+    "startDate": "2026-09-10",
+    "endDate": "2029-09-09",
+    "amount": 121787000.0,
+    "recipient": "CLARK CONSTRUCTION GROUP LLC",
+    "tags": [
+      "cybersecurity",
+      "commercial and institutional building construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_W912DR26CA019_9700_-NONE-_-NONE-"
+  },
+  {
+    "id": "91003121f0331",
+    "type": "government",
+    "title": "Federal Student Aid cybersecurity operations",
+    "description": "THE PURPOSE OF THIS BLANKET PURCHASE AGREEMENT (BPA) CALL ORDER IS TO PROVIDE THE DEPARTMENT OF EDUCATION (DOED) FEDERAL STUDENT AID (FSA) WITH CYBERSECURITY OPERATIONS SUPPORT TO THE DOED ENTERPRISE CYBERSECURITY GROUP (ESG).",
+    "agency": "Department of Education",
+    "office": "Department of Education",
+    "startDate": "2021-08-17",
+    "endDate": "2027-02-21",
+    "amount": 62347571.99,
+    "recipient": "ZEN STRATEGICS LLC",
+    "tags": [
+      "cybersecurity",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_91003121F0331_9100_91003121A0021_9100"
+  },
+  {
+    "id": "1333bj22f00280018",
+    "type": "government",
+    "title": "Commerce cybersecurity operations support",
+    "description": "FY22 CYBERSECURITY OPERATIONS CONTRACT SUPPORT SERVICES",
+    "agency": "Department of Commerce",
+    "office": "U.S. Patent and Trademark Office",
+    "startDate": "2022-05-09",
+    "endDate": "2027-05-08",
+    "amount": 40323599.05,
+    "recipient": "XOR SECURITY LLC",
+    "tags": [
+      "cybersecurity",
+      "computer facilities management services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_1333BJ22F00280018_1344_GS35F525GA_4732"
+  },
+  {
+    "id": "70rtac22fr0000043",
+    "type": "government",
+    "title": "CISA cybersecurity operations and engineering",
+    "description": "THE PURPOSE OF THIS TASK ORDER IS FOR CISA'S CYBERSECURITY OPERATIONS AND ENGINEERING SUPPORT",
+    "agency": "Department of Homeland Security (DHS)",
+    "office": "Office of Procurement Operations",
+    "startDate": "2022-04-11",
+    "endDate": "2024-06-29",
+    "amount": 24040513.5,
+    "recipient": "LEIDOS, INC.",
+    "tags": [
+      "cybersecurity",
+      "other computer related services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_70RTAC22FR0000043_7001_HSHQDC16D00009_7001"
+  },
+  {
+    "id": "191bwc24c0008",
+    "type": "government",
+    "title": "International wastewater plant rehabilitation and expansion",
+    "description": "INTERNATIONAL WASTEWATER TREATMENT PLANT REHABILITATION AND EXPANSION PROJECT",
+    "agency": "Department of State",
+    "office": "International Boundary and Water Commission: U.S.-Mexico",
+    "startDate": "2024-08-20",
+    "endDate": "2031-12-31",
+    "amount": 552372021.0,
+    "recipient": "PCL CONSTRUCTION INC",
+    "tags": [
+      "wastewater",
+      "water and sewer line and related structures construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_191BWC24C0008_19BM_-NONE-_-NONE-"
+  },
+  {
+    "id": "140p2025c0038",
+    "type": "government",
+    "title": "Yosemite El Portal wastewater facility rehabilitation",
+    "description": "YOSE 196416 REHABILITATE EL PORTAL WASTEWATER TREATMENT FACILITY AND ADMINISTRATIVE CAMP THE WORK OF THIS CONTRACT IS FOR THE CONSTRUCTION OF: YOSE 196416 REHABILITATE EL PORTAL WASTEWATER TREATMENT FACILITY AND ADMINISTRATIVE CAMP IN YOSEMITE NAT…",
+    "agency": "Department of the Interior",
+    "office": "Departmental Offices",
+    "startDate": "2025-05-16",
+    "endDate": "2029-08-17",
+    "amount": 217968196.99,
+    "recipient": "KIEWIT INFRASTRUCTURE WEST CO.",
+    "tags": [
+      "wastewater",
+      "other heavy and civil engineering construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_140P2025C0038_1443_-NONE-_-NONE-"
+  },
+  {
+    "id": "140p2026c0016",
+    "type": "government",
+    "title": "Yellowstone Canyon Village wastewater rehabilitation",
+    "description": "YELL 326133 REHABILITATE CANYON VILLAGE WASTEWATER TREATMENT SYSTEMS",
+    "agency": "Department of the Interior",
+    "office": "Departmental Offices",
+    "startDate": "2026-04-22",
+    "endDate": "2029-10-05",
+    "amount": 129239568.0,
+    "recipient": "RECORD STEEL AND CONSTRUCTION, INC.",
+    "tags": [
+      "wastewater",
+      "water and sewer line and related structures construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_140P2026C0016_1443_-NONE-_-NONE-"
+  },
+  {
+    "id": "140p2026c0032",
+    "type": "government",
+    "title": "Yosemite Tuolumne Meadows wastewater plant replacement",
+    "description": "YOSE 215363 - REPLACE TUOLUMNE MEADOWS WASTEWATER TREATMENT PLANT, AT YOSEMITE NATIONAL PARK IN CALIFORNIA.",
+    "agency": "Department of the Interior",
+    "office": "National Park Service",
+    "startDate": "2026-06-11",
+    "endDate": "2031-12-31",
+    "amount": 103310000.0,
+    "recipient": "KIEWIT INFRASTRUCTURE WEST CO.",
+    "tags": [
+      "wastewater",
+      "other heavy and civil engineering construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_140P2026C0032_1443_-NONE-_-NONE-"
+  },
+  {
+    "id": "140p2025c0007",
+    "type": "government",
+    "title": "Mount Rushmore wastewater plant expansion",
+    "description": "MORU 272051, REHABILITATE AND EXPAND WASTEWATER TREATMENT PLANT, MOUNT RUSHMORE NATIONAL MEMORIAL, KEYSTONE, SOUTH DAKOTA",
+    "agency": "Department of the Interior",
+    "office": "Departmental Offices",
+    "startDate": "2024-12-26",
+    "endDate": "2027-07-05",
+    "amount": 27839612.07,
+    "recipient": "R.C.S. CONSTRUCTION, INC.",
+    "tags": [
+      "wastewater",
+      "water and sewer line and related structures construction"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_140P2025C0007_1443_-NONE-_-NONE-"
+  },
+  {
+    "id": "75n98022f00013",
+    "type": "government",
+    "title": "NIH intramural training website modernization",
+    "description": "NATIONAL INSTITUTE OF HEALTH (NIH), OFFICE OF INTRAMURAL TRAINING & EDUCATION (OITE) WEBSITE MODERNIZATION PROJECT P3 BCC TO# 008 OD/OITE",
+    "agency": "Department of Health and Human Services (HHS)",
+    "office": "National Institutes of Health (NIH)",
+    "startDate": "2022-09-15",
+    "endDate": "2026-02-28",
+    "amount": 3782920.98,
+    "recipient": "BLACK CANYON CONSULTING LLC",
+    "tags": [
+      "website modernization",
+      "administrative management and general management consulting services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_75N98022F00013_7529_75N98022D00019_7529"
+  },
+  {
+    "id": "12314424f0545",
+    "type": "government",
+    "title": "Foreign Agricultural Service website modernization",
+    "description": "FOREIGN AGRICULTURAL SERVICE (FAS) WEBSITE MODERNIZATION AND MAINTENANCE",
+    "agency": "Department of Agriculture (USDA)",
+    "office": "Office of the Chief Financial Officer",
+    "startDate": "2024-09-28",
+    "endDate": "2027-03-27",
+    "amount": 1613681.06,
+    "recipient": "METAPHASE CONSULTING LLC",
+    "tags": [
+      "website modernization",
+      "computer systems design services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_12314424F0545_1205_47QTCB22D0095_4732"
+  },
+  {
+    "id": "1305m324f0063",
+    "type": "government",
+    "title": "NOAA ocean exploration website modernization",
+    "description": "NONPERSONAL SERVICES FOR OCEAN EXPLORATION WEBSITE MODERNIZATION",
+    "agency": "Department of Commerce",
+    "office": "National Oceanic and Atmospheric Administration (NOAA)",
+    "startDate": "2024-03-06",
+    "endDate": "2025-09-05",
+    "amount": 239915.55,
+    "recipient": "URBAN EMU, LLC",
+    "tags": [
+      "website modernization",
+      "custom computer programming services"
+    ],
+    "sourceUrl": "https://www.usaspending.gov/award/CONT_AWD_1305M324F0063_1330_47QTCA20D003Z_4732"
+  },
+  {
+    "id": "18f-analytics-usa-gov",
+    "type": "software",
+    "title": "analytics.usa.gov",
+    "description": "The US federal government's web traffic.",
+    "agency": "18F, General Services Administration (GSA)",
+    "startDate": "2014-12-30",
+    "updatedDate": "2026-12-29",
+    "language": "JavaScript",
+    "stars": 785,
+    "license": "Other",
+    "tags": [
+      "analytics",
+      "analytics-dashboard",
+      "dap",
+      "statistics",
+      "traffic"
+    ],
+    "sourceUrl": "https://github.com/18F/analytics.usa.gov"
+  },
+  {
+    "id": "18f-analytics-reporter",
+    "type": "software",
+    "title": "analytics-reporter",
+    "description": "Lightweight analytics reporting and publishing tool for Digital Analytics Program's Google Analytics 360 data.",
+    "agency": "18F, General Services Administration (GSA)",
+    "startDate": "2014-12-02",
+    "updatedDate": "2026-09-29",
+    "language": "JavaScript",
+    "stars": 669,
+    "license": "Other",
+    "tags": [
+      "analytics",
+      "google-analytics"
+    ],
+    "sourceUrl": "https://github.com/18F/analytics-reporter"
+  },
+  {
+    "id": "18f-18f-gsa-gov",
+    "type": "software",
+    "title": "18f.gsa.gov",
+    "description": "The 18F website",
+    "agency": "18F, General Services Administration (GSA)",
+    "startDate": "2014-03-01",
+    "updatedDate": "2026-07-04",
+    "language": "HTML",
+    "stars": 338,
+    "license": "Other",
+    "tags": [
+      "active",
+      "federalist"
+    ],
+    "sourceUrl": "https://github.com/18F/18f.gsa.gov"
+  },
+  {
+    "id": "18f-api-all-the-x",
+    "type": "software",
+    "title": "API-All-the-X",
+    "description": "Resources and Materials for the /Developer Program",
+    "agency": "18F, General Services Administration (GSA)",
+    "startDate": "2014-03-14",
+    "updatedDate": "2026-10-02",
+    "language": "CSS",
+    "stars": 186,
+    "license": "Other",
+    "tags": [],
+    "sourceUrl": "https://github.com/18F/API-All-the-X"
+  },
+  {
+    "id": "cdcgov-sars-cov-2-sequencing",
+    "type": "software",
+    "title": "SARS-CoV-2_Sequencing",
+    "description": "A collection of sequencing protocols and bioinformatic resources for SARS-CoV-2 sequencing.",
+    "agency": "Centers for Disease Control and Prevention (CDC)",
+    "startDate": "2020-03-18",
+    "updatedDate": "2023-04-12",
+    "language": "Perl",
+    "stars": 346,
+    "license": "Apache License 2.0",
+    "tags": [],
+    "sourceUrl": "https://github.com/CDCgov/SARS-CoV-2_Sequencing"
+  },
+  {
+    "id": "cdcgov-phoenix",
+    "type": "software",
+    "title": "phoenix",
+    "description": "🔥🐦🔥PHoeNIx: a platform agnostic pipeline for healthcare-associated and antimicrobial resistant pathogens",
+    "agency": "Centers for Disease Control and Prevention (CDC)",
+    "startDate": "2022-05-10",
+    "updatedDate": "2026-12-28",
+    "language": "Python",
+    "stars": 115,
+    "license": "Apache License 2.0",
+    "tags": [],
+    "sourceUrl": "https://github.com/CDCgov/phoenix"
+  },
+  {
+    "id": "cdcgov-mycosnp-nf",
+    "type": "software",
+    "title": "mycosnp-nf",
+    "description": "MycoSNP: Whole Genome Sequencing Analysis of Fungal Isolates",
+    "agency": "Centers for Disease Control and Prevention (CDC)",
+    "startDate": "2022-02-24",
+    "updatedDate": "2026-12-14",
+    "language": "Nextflow",
+    "stars": 102,
+    "license": "Apache License 2.0",
+    "tags": [],
+    "sourceUrl": "https://github.com/CDCgov/mycosnp-nf"
+  },
+  {
+    "id": "cdcgov-datasets-sars-cov-2",
+    "type": "software",
+    "title": "datasets-sars-cov-2",
+    "description": "Benchmark datasets for WGS analysis of SARS-CoV-2. (https://peerj.com/articles/13821/)",
+    "agency": "Centers for Disease Control and Prevention (CDC)",
+    "startDate": "2021-08-09",
+    "updatedDate": "2023-03-23",
+    "language": "Perl",
+    "stars": 61,
+    "license": "Apache License 2.0",
+    "tags": [
+      "bioinformatics",
+      "public-health",
+      "sars-cov-2"
+    ],
+    "sourceUrl": "https://github.com/CDCgov/datasets-sars-cov-2"
+  },
+  {
+    "id": "gsa-data",
+    "type": "software",
+    "title": "data",
+    "description": "Assorted data from the General Services Administration.",
+    "agency": "General Services Administration (GSA)",
+    "startDate": "2014-10-08",
+    "updatedDate": "2024-04-17",
+    "language": "HTML",
+    "stars": 2377,
+    "license": null,
+    "tags": [
+      "data",
+      "domains",
+      "enterprise",
+      "standards",
+      "technology"
+    ],
+    "sourceUrl": "https://github.com/GSA/data"
+  },
+  {
+    "id": "gsa-data-gov",
+    "type": "software",
+    "title": "data.gov",
+    "description": "Main repository for the data.gov service",
+    "agency": "General Services Administration (GSA)",
+    "startDate": "2015-09-08",
+    "updatedDate": "2026-12-29",
+    "language": "Python",
+    "stars": 1179,
+    "license": "Other",
+    "tags": [
+      "ansible",
+      "infrastructure",
+      "provisioning",
+      "stack",
+      "terraform"
+    ],
+    "sourceUrl": "https://github.com/GSA/data.gov"
+  },
+  {
+    "id": "gsa-https",
+    "type": "software",
+    "title": "https",
+    "description": "The HTTPS-Only Standard for federal domains (M-15-13), and implementation guidance.",
+    "agency": "General Services Administration (GSA)",
+    "startDate": "2015-01-02",
+    "updatedDate": "2026-04-08",
+    "language": "Python",
+    "stars": 297,
+    "license": "Other",
+    "tags": [],
+    "sourceUrl": "https://github.com/GSA/https"
+  },
+  {
+    "id": "gsa-code-gov",
+    "type": "software",
+    "title": "code-gov",
+    "description": "An informative repo for all Code.gov repos",
+    "agency": "General Services Administration (GSA)",
+    "startDate": "2018-01-18",
+    "updatedDate": "2024-09-06",
+    "language": null,
+    "stars": 296,
+    "license": "Other",
+    "tags": [
+      "civic-tech",
+      "code-gov",
+      "code-inventory",
+      "gov",
+      "government",
+      "gsa"
+    ],
+    "sourceUrl": "https://github.com/GSA/code-gov"
+  },
+  {
+    "id": "cisagov-scubagear",
+    "type": "software",
+    "title": "ScubaGear",
+    "description": "Automation to assess the state of your M365 tenant against CISA's baselines",
+    "agency": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "startDate": "2022-07-21",
+    "updatedDate": "2026-12-29",
+    "language": "PowerShell",
+    "stars": 2885,
+    "license": "Creative Commons Zero v1.0 Universal",
+    "tags": [
+      "assessment-tool",
+      "cisa",
+      "contributions-welcome",
+      "cybersecurity",
+      "m365",
+      "open-policy-agent"
+    ],
+    "sourceUrl": "https://github.com/cisagov/ScubaGear"
+  },
+  {
+    "id": "cisagov-malcolm",
+    "type": "software",
+    "title": "Malcolm",
+    "description": "Malcolm is a powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.",
+    "agency": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "startDate": "2019-05-13",
+    "updatedDate": "2026-12-18",
+    "language": "Python",
+    "stars": 2678,
+    "license": "Other",
+    "tags": [
+      "arkime",
+      "cybersecurity",
+      "infosec",
+      "network-security",
+      "network-traffic-analysis",
+      "networksecurity"
+    ],
+    "sourceUrl": "https://github.com/cisagov/Malcolm"
+  },
+  {
+    "id": "cisagov-decider",
+    "type": "software",
+    "title": "decider",
+    "description": "A web application that assists network defenders, analysts, and researchers in the process of mapping adversary behaviors to the MITRE ATT&CK® framework.",
+    "agency": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "startDate": "2023-02-15",
+    "updatedDate": "2026-02-20",
+    "language": "HTML",
+    "stars": 1242,
+    "license": "Other",
+    "tags": [
+      "cybersecurity",
+      "ttp"
+    ],
+    "sourceUrl": "https://github.com/cisagov/decider"
+  },
+  {
+    "id": "cisagov-thorium",
+    "type": "software",
+    "title": "thorium",
+    "description": "A scalable file analysis and data generation platform that allows users to easily orchestrate arbitrary docker/vm/shell tools at scale.",
+    "agency": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "startDate": "2025-04-16",
+    "updatedDate": "2026-12-28",
+    "language": "Rust",
+    "stars": 1040,
+    "license": "Other",
+    "tags": [
+      "docker",
+      "kubernetes",
+      "malware-analysis",
+      "rust",
+      "rust-lang",
+      "scalability"
+    ],
+    "sourceUrl": "https://github.com/cisagov/thorium"
+  },
+  {
+    "id": "nasa-openmct",
+    "type": "software",
+    "title": "openmct",
+    "description": "A web based mission control framework. ",
+    "agency": "National Aeronautics and Space Administration (NASA)",
+    "startDate": "2015-06-02",
+    "updatedDate": "2026-12-29",
+    "language": "JavaScript",
+    "stars": 13263,
+    "license": "Other",
+    "tags": [],
+    "sourceUrl": "https://github.com/nasa/openmct"
+  },
+  {
+    "id": "nasa-fprime",
+    "type": "software",
+    "title": "fprime",
+    "description": "F´ - A flight software and embedded systems framework",
+    "agency": "National Aeronautics and Space Administration (NASA)",
+    "startDate": "2017-06-22",
+    "updatedDate": "2026-12-29",
+    "language": "C++",
+    "stars": 11974,
+    "license": "Apache License 2.0",
+    "tags": [
+      "components",
+      "cpp",
+      "embedded",
+      "embedded-systems",
+      "flight",
+      "flight-software"
+    ],
+    "sourceUrl": "https://github.com/nasa/fprime"
+  },
+  {
+    "id": "nasa-nasa-3d-resources",
+    "type": "software",
+    "title": "NASA-3D-Resources",
+    "description": "Here you'll find a growing collection of 3D models, textures, and images from inside NASA.",
+    "agency": "National Aeronautics and Space Administration (NASA)",
+    "startDate": "2014-07-23",
+    "updatedDate": "2025-06-03",
+    "language": null,
+    "stars": 3932,
+    "license": null,
+    "tags": [],
+    "sourceUrl": "https://github.com/nasa/NASA-3D-Resources"
+  },
+  {
+    "id": "nasa-spacewasm",
+    "type": "software",
+    "title": "spacewasm",
+    "description": "A flight-compliant WebAssembly interpreter.",
+    "agency": "National Aeronautics and Space Administration (NASA)",
+    "startDate": "2026-06-24",
+    "updatedDate": "2026-12-29",
+    "language": "Rust",
+    "stars": 1649,
+    "license": "Apache License 2.0",
+    "tags": [
+      "embedded-systems",
+      "flight-software",
+      "webassembly"
+    ],
+    "sourceUrl": "https://github.com/nasa/spacewasm"
+  },
+  {
+    "id": "usds-playbook",
+    "type": "software",
+    "title": "playbook",
+    "description": "The Digital Services Playbook",
+    "agency": "U.S. Digital Service (USDS)",
+    "startDate": "2014-08-05",
+    "updatedDate": "2025-10-20",
+    "language": "SCSS",
+    "stars": 1625,
+    "license": null,
+    "tags": [],
+    "sourceUrl": "https://github.com/usds/playbook"
+  },
+  {
+    "id": "usds-us-forms-system",
+    "type": "software",
+    "title": "us-forms-system",
+    "description": "Build React forms with JSON Schema and the U.S. Web Design System",
+    "agency": "U.S. Digital Service (USDS)",
+    "startDate": "2018-04-13",
+    "updatedDate": "2022-12-07",
+    "language": "JavaScript",
+    "stars": 146,
+    "license": "Other",
+    "tags": [],
+    "sourceUrl": "https://github.com/usds/us-forms-system"
+  },
+  {
+    "id": "usds-ditap-curriculum-update",
+    "type": "software",
+    "title": "ditap-curriculum-update",
+    "description": "The DITAP Curriculum Update aims to modernize the DITAP training program by auditing and updating its content, resources, and assessment methods to reflect current procurement practices. The product vision is for DITAP to be “an open-source learning model that makes DITAP scalable, adaptable, and future-proof.”",
+    "agency": "U.S. Digital Service (USDS)",
+    "startDate": "2024-09-04",
+    "updatedDate": "2026-12-29",
+    "language": "MDX",
+    "stars": 20,
+    "license": "Other",
+    "tags": [
+      "liascript",
+      "liascript-course"
+    ],
+    "sourceUrl": "https://github.com/usds/ditap-curriculum-update"
+  },
+  {
+    "id": "usnistgov-macos-security",
+    "type": "software",
+    "title": "macos_security",
+    "description": "macOS Security Compliance Project",
+    "agency": "National Institute of Standards and Technology (NIST)",
+    "startDate": "2020-06-05",
+    "updatedDate": "2026-12-28",
+    "language": "YAML",
+    "stars": 2580,
+    "license": "Other",
+    "tags": [
+      "apple",
+      "bash",
+      "compliance",
+      "macos",
+      "mdm",
+      "mscp"
+    ],
+    "sourceUrl": "https://github.com/usnistgov/macos_security"
+  },
+  {
+    "id": "usnistgov-oscal",
+    "type": "software",
+    "title": "OSCAL",
+    "description": "Open Security Controls Assessment Language (OSCAL)",
+    "agency": "National Institute of Standards and Technology (NIST)",
+    "startDate": "2016-09-16",
+    "updatedDate": "2026-12-25",
+    "language": "XSLT",
+    "stars": 995,
+    "license": "Other",
+    "tags": [
+      "assessment",
+      "authorization",
+      "automation",
+      "compliance",
+      "json",
+      "nist"
+    ],
+    "sourceUrl": "https://github.com/usnistgov/OSCAL"
+  },
+  {
+    "id": "usnistgov-800-63-3",
+    "type": "software",
+    "title": "800-63-3",
+    "description": "Home to public development of NIST Special Publication 800-63-3: Digital Authentication Guidelines",
+    "agency": "National Institute of Standards and Technology (NIST)",
+    "startDate": "2016-04-28",
+    "updatedDate": "2025-08-29",
+    "language": "CSS",
+    "stars": 726,
+    "license": "Other",
+    "tags": [],
+    "sourceUrl": "https://github.com/usnistgov/800-63-3"
+  },
+  {
+    "id": "usnistgov-fipy",
+    "type": "software",
+    "title": "fipy",
+    "description": "FiPy is a Finite Volume PDE solver written in Python",
+    "agency": "National Institute of Standards and Technology (NIST)",
+    "startDate": "2014-08-25",
+    "updatedDate": "2026-12-10",
+    "language": "Python",
+    "stars": 660,
+    "license": "Other",
+    "tags": [
+      "materials-science",
+      "modeling",
+      "partial-differential-equations",
+      "phase-field",
+      "scientific-computing",
+      "scientific-computing-with-python"
+    ],
+    "sourceUrl": "https://github.com/usnistgov/fipy"
+  },
+  {
+    "id": "uswds-uswds",
+    "type": "software",
+    "title": "uswds",
+    "description": "The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.",
+    "agency": "U.S. Web Design System, General Services Administration (GSA)",
+    "startDate": "2015-05-20",
+    "updatedDate": "2026-12-29",
+    "language": "JavaScript",
+    "stars": 7264,
+    "license": "Other",
+    "tags": [
+      "design",
+      "design-systems",
+      "government",
+      "uswds"
+    ],
+    "sourceUrl": "https://github.com/uswds/uswds"
+  },
+  {
+    "id": "uswds-public-sans",
+    "type": "software",
+    "title": "public-sans",
+    "description": "A strong, neutral, principles-driven, open source typeface for text or display",
+    "agency": "U.S. Web Design System, General Services Administration (GSA)",
+    "startDate": "2016-11-04",
+    "updatedDate": "2026-10-01",
+    "language": "Shell",
+    "stars": 4764,
+    "license": "Other",
+    "tags": [
+      "font",
+      "geometric",
+      "ofl",
+      "sans-serif",
+      "sil",
+      "typeface"
+    ],
+    "sourceUrl": "https://github.com/uswds/public-sans"
+  },
+  {
+    "id": "uswds-uswds-site",
+    "type": "software",
+    "title": "uswds-site",
+    "description": "The U.S. Web Design System documentation website, documenting the design system for the federal government.",
+    "agency": "U.S. Web Design System, General Services Administration (GSA)",
+    "startDate": "2016-07-27",
+    "updatedDate": "2026-12-28",
+    "language": "HTML",
+    "stars": 255,
+    "license": "Other",
+    "tags": [
+      "design-system",
+      "documentation",
+      "federal-government",
+      "uswds",
+      "web-design-and-development"
+    ],
+    "sourceUrl": "https://github.com/uswds/uswds-site"
+  },
+  {
+    "id": "uswds-uswds-for-designers",
+    "type": "software",
+    "title": "uswds-for-designers",
+    "description": "USWDS visual design and UX assets",
+    "agency": "U.S. Web Design System, General Services Administration (GSA)",
+    "startDate": "2015-06-18",
+    "updatedDate": "2026-10-01",
+    "language": "Shell",
+    "stars": 208,
+    "license": "Other",
+    "tags": [
+      "adobe",
+      "government",
+      "sketch",
+      "sketch-libraries",
+      "stickersheet",
+      "uswds"
+    ],
+    "sourceUrl": "https://github.com/uswds/uswds-for-designers"
+  }
+]
